@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Карта гостя · демо",
+  "short_name": "Кофейня · демо",
+  "lang": "ru",
+  "display": "standalone",
+  "background_color": "#39271F",
+  "theme_color": "#39271F",
+  "start_url": "./",
+  "scope": "./",
+  "description": "Семь покупок и напиток в подарок",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
