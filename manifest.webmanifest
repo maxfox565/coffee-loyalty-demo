@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Карта гостя · демо",
-  "short_name": "Кофейня · демо",
+  "name": "Кофейня МОПС · Карта гостя",
+  "short_name": "МОПС",
   "lang": "ru",
   "display": "standalone",
-  "background_color": "#39271F",
-  "theme_color": "#39271F",
+  "background_color": "#E8B94F",
+  "theme_color": "#E8B94F",
   "start_url": "./",
   "scope": "./",
-  "description": "Семь покупок и напиток в подарок",
+  "description": "Шесть покупок — седьмой напиток в подарок",
   "icons": [
     {
       "src": "./icon-192.png",
